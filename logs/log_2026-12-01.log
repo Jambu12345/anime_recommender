@@ -1,0 +1,23 @@
+2026-12-01 20:34:20,625 - INFO - Starting to build pipeline...
+2026-12-01 20:34:20,755 - INFO - Data  loaded and processed...
+2026-12-01 20:35:51,808 - INFO - No device provided, using cpu
+2026-12-01 20:35:52,279 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-01 20:35:52,310 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-01 20:35:53,863 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-01 20:35:54,090 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-01 20:35:54,531 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-01 20:35:54,532 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-01 20:36:45,580 - INFO - Vector store Built sucesfully....
+2026-12-01 20:36:45,580 - INFO - Pipelien built sucesfuly....
+2026-12-01 20:38:42,424 - INFO - Intializing Recommdation Pipeline
+2026-12-01 20:39:08,821 - INFO - No device provided, using cpu
+2026-12-01 20:39:09,262 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-01 20:39:09,279 - INFO - Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-01 20:39:10,414 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-01 20:39:10,646 - INFO - HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-01 20:39:11,013 - INFO - HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-12-01 20:39:11,014 - WARNING - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-01 20:39:20,553 - INFO - Pipleine intialized sucesfully...
+2026-12-01 20:39:38,547 - INFO - Recived a query light hearted anime with school settings
+2026-12-01 20:39:41,150 - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-01 20:39:41,190 - INFO - Recommendation generated sucesfulyy...
